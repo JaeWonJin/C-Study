@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="소스 파일\최근">
+      <UniqueIdentifier>{c1859f86-adb8-4941-93ba-5f0f8a2808fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\이전">
+      <UniqueIdentifier>{ce8eb262-7be1-4791-b73d-1edf0e08528b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DataStructure">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="DataStructure\01. DyanamicArray">
+      <UniqueIdentifier>{87640786-0cb8-40f7-9cce-46d118e7e4ca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DataStructure\02. LinkedList">
+      <UniqueIdentifier>{07aa1d27-1fbe-4df5-809e-cce476266efc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DataStructure\03. BinarySearchTree">
+      <UniqueIdentifier>{58002c58-b692-4907-9059-aee839349e69}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Array.cpp">
+      <Filter>DataStructure\01. DyanamicArray</Filter>
+    </ClCompile>
+    <ClCompile Include="linked_list.cpp">
+      <Filter>DataStructure\02. LinkedList</Filter>
+    </ClCompile>
+    <ClCompile Include="CArray.cpp">
+      <Filter>DataStructure\01. DyanamicArray</Filter>
+    </ClCompile>
+    <ClCompile Include="main_01%28자료형,연산자%29.cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_02%28비트연산자%29.cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_03%28switch%29.cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_04(반복문).cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0625%28함수%29.cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0626(함수 오버로딩).cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0626(재귀함수, 스택오버플로우).cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0627.cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0701(namespace).cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0701(구조체 크기).cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0701%28배열, 구조체%29.cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0702(포인터).cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0702(포인터의 자료형).cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0703(const 포인터).cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0703%28메모리 복사, 주소연산, 포인터%29.cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0704%28동적 할당%29.cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0705%28동적 배열%29.cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0710%28연결형 리스트%29.cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0710(클래스).cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0712(연산자 오버로딩).cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0712%28클래스_기능, 레퍼런스%29.cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0715%28연산자 오버로딩, cout%29.cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0715(클래스로 구현한 동적배열).cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0716(템플릿).cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0717(동적배열, iterator).cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0718(iterator, erase).cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0722%28CArray erase%29.cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="MyMath.cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0730%28BST%29.cpp">
+      <Filter>소스 파일\최근</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0724%28String%29.cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0731(BST).cpp">
+      <Filter>소스 파일\최근</Filter>
+    </ClCompile>
+    <ClCompile Include="test.cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0806%28클래스 상속%29.cpp">
+      <Filter>소스 파일\최근</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0723%28LinkedList%29.cpp">
+      <Filter>소스 파일\이전</Filter>
+    </ClCompile>
+    <ClCompile Include="main_0808(클래스 다형성).cpp">
+      <Filter>소스 파일\최근</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="MyMath.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Array.h">
+      <Filter>DataStructure\01. DyanamicArray</Filter>
+    </ClInclude>
+    <ClInclude Include="linked_list.h">
+      <Filter>DataStructure\02. LinkedList</Filter>
+    </ClInclude>
+    <ClInclude Include="CArray.h">
+      <Filter>DataStructure\01. DyanamicArray</Filter>
+    </ClInclude>
+    <ClInclude Include="CList.h">
+      <Filter>DataStructure\02. LinkedList</Filter>
+    </ClInclude>
+    <ClInclude Include="BST.h">
+      <Filter>DataStructure\03. BinarySearchTree</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
